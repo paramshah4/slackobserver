@@ -1,0 +1,14 @@
+# Your Everyday Assistant - Dependencies
+
+# Slack SDK
+slack-bolt>=1.18.0
+slack-sdk>=3.21.0
+
+# Anthropic Claude API
+anthropic>=0.18.0
+
+# Scheduler for automated workflows
+schedule>=1.2.0
+
+# Utilities
+python-dotenv>=1.0.0
